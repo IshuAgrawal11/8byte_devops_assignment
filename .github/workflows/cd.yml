@@ -90,7 +90,7 @@ jobs:
           kubectl rollout status deployment/assignment-app -n staging --timeout=120s || true
 
   deploy-production:
-    needs: deploy-staging
+    needs: [build-and-push, deploy-staging]
     if: github.ref == 'refs/heads/main'
     runs-on: ubuntu-latest
     environment: production
