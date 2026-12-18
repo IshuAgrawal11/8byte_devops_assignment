@@ -333,7 +333,7 @@ Make sure the following tools are installed before getting started:
 |---|---|---|
 | `terraform` | ≥ 1.5 | Infrastructure provisioning |
 | `aws` CLI | ≥ 2.x | AWS authentication & EKS access |
-| `kubectl` | ≥ 1.29 | Kubernetes cluster management |
+| `kubectl` | ≥ 1.32 | Kubernetes cluster management |
 | `helm` | ≥ 3.x | Prometheus/Grafana/Loki deployment |
 | `docker` | ≥ 24.x | Container build (local) |
 
